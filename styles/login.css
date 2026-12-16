@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat' sans-serif;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #F4F5F7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-card {
+    display: flex;
+    width: 820px;
+    max-width: 95%;
+    min-height: 480px;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.login-panel {
+    background: linear-gradient(135deg, #FF7A18, #FF4B2B);
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px;
+    
+}
+
+.login-panel h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.login-panel p {
+    font-size: 15px;
+    line-height: 1.5;
+    max-width: 280px;
+    color: white;
+}
+
+.login-form {
+    flex: 1;
+    padding: 45px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.titulo {
+    font-family: 'Montserrat', serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: #222;
+    text-align: center;
+    margin-bottom: 30px;
+    margin-top: 1px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.inputs {
+    border: none;
+    background-color: #EEEEEE;
+    padding: 12px 15px;
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+    border-radius: 0px;
+    outline: none;
+}
+
+.recuerda {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 300;
+    color: #888;
+    cursor: pointer;
+}
+
+.champer {
+    accent-color: #FF4B2B;
+    cursor: pointer;
+}
+
+button {
+    background-color: #FF4B2B;
+    color: #FFFFFF;
+    border: none;
+    padding: 14px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    margin-top: 10px;
+    border-radius: 0px;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #E03A1C;
+}
+
+.login-panel {
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+}
+
+.login-panel a {
+    color: #FF4B2B;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 15px;
+    text-align: center
+}
+.switch {
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+    margin-top: 15px;
+}
